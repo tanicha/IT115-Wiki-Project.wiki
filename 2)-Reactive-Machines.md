@@ -3,9 +3,7 @@ Reactive machines are simple in that they don't store "memories" or use previous
 
 ## Examples of Reactive Machines
 
-* _**Deep Blue**_, IBM‘s chess-playing supercomputer.
-
-<img src="https://pbs.twimg.com/media/DeXC3zVU0AAfee4.jpg" width="400" height="250">
+* _**Deep Blue**_, IBM‘s chess-playing supercomputer. <img src="https://pbs.twimg.com/media/DeXC3zVU0AAfee4.jpg" width="400" height="250">
 
 * _**AlphaGo**_, Google Deepmind's computer program that plays the board game Go. 
 
