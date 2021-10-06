@@ -17,6 +17,6 @@ There are four types of Artificial Intelligence,
 * Theory of Mind
 * Self-Awareness
 
-[Table of Contents](https://github.com/tanicha/IT115-Wiki-Project/wiki/Table-of-Contents)
+[Table of Contents](https://github.com/tanicha/IT115-Wiki-Project/wiki/6)-Resource-Page)
 
 [Resource Page](https://github.com/tanicha/IT115-Wiki-Project/wiki/Resources-Page)
