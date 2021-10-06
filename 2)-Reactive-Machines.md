@@ -14,7 +14,7 @@ Reactive machines are simple in that they don't store "memories" or use previous
 
 ### How Reactive Machines Work
 
-DeepBlue, the chess-playing computer operates by recognizing the pieces on a chess board and understanding how they move according to the rules of chess, acknowledging each piece's current position, and selecting the best logical play at the time. The machine does not look for future potential plays, but rather focuses on current scenarios and reacts on it as per possible best action.
+Deep Blue, the chess-playing computer operates by recognizing the pieces on a chess board and understanding how they move according to the rules of chess, acknowledging each piece's current position, and selecting the best logical play at the time. The machine does not look for future potential plays, but rather focuses on current scenarios and reacts on it as per possible best action.
 
 AlphaGo, which has beaten top human Go specialists, is unable to predict all possible future moves as well. It uses a neural network to analyze game advances, which is more advanced than Deep Blue's. 
 
