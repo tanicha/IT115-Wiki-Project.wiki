@@ -1,4 +1,4 @@
-IT 115 Wiki Project
+IT 115 Wiki Project: Artificial Intelligence (AI)
 
 Project Group Members: _Tani, Kim, Kamal, Alan_
 
