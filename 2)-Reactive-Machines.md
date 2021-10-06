@@ -11,3 +11,7 @@ Reactive machines are simple in that they don't store "memories" or use previous
 
 
 _Written by Tani Cha_
+
+{:refdef: style="width: 10px; height: 10px"}
+[![Octocat](https://github.githubassets.com/images/icons/emoji/octocat.png)](./somelink)
+{: refdef}
