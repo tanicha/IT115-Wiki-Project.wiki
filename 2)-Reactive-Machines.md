@@ -12,4 +12,4 @@ Reactive machines are simple in that they don't store "memories" or use previous
 
 _Written by Tani Cha_
 
-<img src="https://edgy.app/wp-content/uploads/2020/10/Showdown-between-Google-DeepMind39s-AlphaGo-AI.webp" width="100" height="100">
+<img src="https://edgy.app/wp-content/uploads/2020/10/Showdown-between-Google-DeepMind39s-AlphaGo-AI.webp" width="200" height="200">
