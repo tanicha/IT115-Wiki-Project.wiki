@@ -7,3 +7,8 @@ Artificial Intelligence (AI) was born in 1956 where Allen Newell, J. C. Shaw and
 * AI achieves incredible accuracy
 * AI gets the most out of data
 # How Many Types of Artificial Intelligence Are There?
+There are four types of Artificial Intelligence,
+1. Reactive Machines
+2. Limited Memory
+3.Theory of Mind
+4.Self-Awareness
