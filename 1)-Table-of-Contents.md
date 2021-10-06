@@ -8,6 +8,6 @@ Home Page
 
 5. Self Awareness
 
-6. Resource Page
+6. Resources
 
 Contact Us Page
