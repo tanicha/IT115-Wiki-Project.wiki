@@ -1,1 +1,8 @@
-Welcome to the IT115-Wiki-Project wiki!
+Artificial Intelligence (AI) was born in 1956 where Allen Newell, J. C. Shaw and Herbert Simon introduced the first AI program. AI allows computers as well as machines to perform intellectual human-like tasks such as reasoning, decision making, problem solving, and the perception of human communication. Computers can be trained to accomplish specific tasks by processing large amounts of data and recognizes patterns. 
+
+* AI automates repetitive learning and discovery through data
+* AI adds intelligence
+* AI adapts through progressive learning algorithms
+* AI analyzes more and deeper data
+* AI achieves incredible accuracy
+* AI gets the most out of data
