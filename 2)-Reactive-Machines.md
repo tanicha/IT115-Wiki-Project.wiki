@@ -1,7 +1,7 @@
 # What are Reactive Machines? 
 Reactive machines are simple in that they don't store "memories" or use previous actions to predict future ones. They simply observe and react to the environment around them. These are the earliest AI systems, and their capabilities are extremely limited. They simulate the ability of the human mind to respond to various stimuli.
 
-### Examples of Reactive Machines
+### **Examples of Reactive Machines**
 
 * _**Deep Blue**_, IBM‘s chess-playing supercomputer. 
 
@@ -12,7 +12,7 @@ Reactive machines are simple in that they don't store "memories" or use previous
 
 <img src="https://edgy.app/wp-content/uploads/2020/10/Showdown-between-Google-DeepMind39s-AlphaGo-AI.webp" width="350" height="250">
 
-### How Reactive Machines Work
+### **How Reactive Machines Work**
 
 Deep Blue, the chess-playing computer operates by recognizing the pieces on a chess board and understanding how they move according to the rules of chess, acknowledging each piece's current position, and selecting the best logical play at the time. The machine does not look for future potential plays, but rather focuses on current scenarios and reacts on it as per possible best action. Every turn was viewed as its own reality, separate from any other movement that was made beforehand.
 
