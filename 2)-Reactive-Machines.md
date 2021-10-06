@@ -1,7 +1,10 @@
 # What are Reactive Machines? 
-Reactive machines are simple in that they don't store "memories" or use previous actions to predict future ones. They simply observe and react to the environment around them.
+Reactive machines are simple in that they don't store "memories" or use previous actions to predict future ones. They simply observe and react to the environment around them. These are the earliest AI systems, and their capabilities are extremely limited. They simulate the ability of the human mind to respond to various stimuli.
 
-
+## Examples of Reactive Machines
+*Deep Blue*, IBM‘s chess-playing supercomputer.
+*AlphaGo*, a computer program that plays the board game Go. Developed by Google DeepMind Technologies.
+![AlphaGo Match](https://edgy.app/wp-content/uploads/2020/10/Showdown-between-Google-DeepMind39s-AlphaGo-AI.webp)
 
 
 _Written by Tani Cha_
