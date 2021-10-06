@@ -7,9 +7,6 @@ Reactive machines are simple in that they don't store "memories" or use previous
 
 * _**AlphaGo**_, Google Deepmind's computer program that plays the board game Go. 
 
-![AlphaGo Match](https://edgy.app/wp-content/uploads/2020/10/Showdown-between-Google-DeepMind39s-AlphaGo-AI.webp)
-
+<img src="https://edgy.app/wp-content/uploads/2020/10/Showdown-between-Google-DeepMind39s-AlphaGo-AI.webp" width="500" height="250">
 
 _Written by Tani Cha_
-
-<img src="https://edgy.app/wp-content/uploads/2020/10/Showdown-between-Google-DeepMind39s-AlphaGo-AI.webp" width="500" height="250">
