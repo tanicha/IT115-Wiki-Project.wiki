@@ -11,3 +11,5 @@
 6.https://courses.cs.washington.edu/courses/csep590/06au/projects/history-ai.pdf
 
 7. https://builtin.com/artificial-intelligence
+
+8. https://sitn.hms.harvard.edu/flash/2017/history-artificial-intelligence/
