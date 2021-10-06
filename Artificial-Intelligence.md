@@ -6,3 +6,4 @@ Artificial Intelligence (AI) was born in 1956 where Allen Newell, J. C. Shaw and
 * AI analyzes more and deeper data
 * AI achieves incredible accuracy
 * AI gets the most out of data
+# How Many Types of Artificial Intelligence Are There?
