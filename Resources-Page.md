@@ -1,4 +1,12 @@
 1.https://www.govtech.com/computing/understanding-the-four-types-of-artificial-intelligence.html
+
 2.https://www.bmc.com/blogs/artificial-intelligence-types/
+
 3.https://www.thedifferenceengine.tech/blog/2019/11/an-introduction-to-artificial-intelligence-the-four-types-of-ai
+
 4.https://www.gigamon.com/products/optimize-traffic/application-intelligence.html#:~:text=Application%20Intelligence%20Benefits%201%20Automatically%20visualize%20thousands%20of,the%20appropriate%20tools%20for%20analysis%20More%20items...%20
+
+5. https://www.europarl.europa.eu/news/en/headlines/society/20200827STO85804/what-is-artificial-intelligence-and-how-is-it-used
+
+6.https://courses.cs.washington.edu/courses/csep590/06au/projects/history-ai.pdf
+
