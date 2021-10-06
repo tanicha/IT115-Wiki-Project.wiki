@@ -5,7 +5,7 @@ Reactive machines are simple in that they don't store "memories" or use previous
 
 * _**Deep Blue**_, IBM‘s chess-playing supercomputer. 
 
-<img src="https://pbs.twimg.com/media/DeXC3zVU0AAfee4.jpg" width="350" height="250">
+<img src="https://pbs.twimg.com/media/DeXC3zVU0AAfee4.jpg" width="350" height="230">
 
 * _**AlphaGo**_, Google DeepMind's computer program that plays the board game Go. 
 
