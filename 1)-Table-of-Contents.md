@@ -1,4 +1,4 @@
-1. Home
+1) Home
 2) Reactive Machines
 3) Limited Memory
 4) Theory of Mind
