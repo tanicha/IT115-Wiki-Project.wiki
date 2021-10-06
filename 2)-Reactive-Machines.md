@@ -5,7 +5,7 @@ Reactive machines are simple in that they don't store "memories" or use previous
 
 * _*Deep Blue*_, IBM‘s chess-playing supercomputer.
 
-* _*AlphaGo*_, a computer program that plays the board game Go. Developed by Google DeepMind Technologies.
+* _*AlphaGo*_, Google Deepmind's computer program that plays the board game Go. 
 
 ![AlphaGo Match](https://edgy.app/wp-content/uploads/2020/10/Showdown-between-Google-DeepMind39s-AlphaGo-AI.webp)
 
