@@ -18,8 +18,6 @@ Reactive AI is the most basic sort of artificial intelligence. Reactive machines
 
 * AlphaGo, which has beaten top human Go specialists, is unable to predict all possible future moves as well. It uses a neural network to analyze game advances, which is more advanced than Deep Blue's. 
 
-Although reactive AI was a significant step forward in artificial intelligence development, these AIs are limited to the tasks for which they were created. As a result, they're naturally constrained and open for development. From this type, scientists created the next level of AI.
-
 
 ### Images of the Reactive Machines
 
@@ -32,6 +30,9 @@ Although reactive AI was a significant step forward in artificial intelligence d
 * _**The Netflix recommendation engine**_:
 
 <img src="https://miro.medium.com/max/2000/1*5kAwzW1H15Hy6uGh7HYC1Q.jpeg" width="450" height="250">                                                           
+
+
+Although reactive AI was a significant step forward in artificial intelligence development, these AIs are limited to the tasks for which they were created. As a result, they're naturally constrained and open for development. From this type, scientists created the next level of AI.
 
 
 _Written by Tani Cha_
