@@ -14,7 +14,7 @@ Reactive machines are simple in that they don't store "memories" or use previous
 
 * _**The Netflix recommendation engine**_, They employ advanced machine learning algorithms to figure out what's most significant from all of these tags and user behavior data. 
 
-<img src="https://miro.medium.com/max/2000/1*5kAwzW1H15Hy6uGh7HYC1Q.jpeg"width="350" height="250">
+<img src="https://miro.medium.com/max/2000/1*5kAwzW1H15Hy6uGh7HYC1Q.jpeg" width="350" height="250">
 
 ### **How Reactive Machines Work**
 
