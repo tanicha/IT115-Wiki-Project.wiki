@@ -13,7 +13,7 @@ Reactive AI is the most basic sort of artificial intelligence. Reactive machines
 * _**AlphaGo**_, Google DeepMind's computer program that plays the board game Go. 
 
 
-* _**The Netflix recommendation engine**_, They employ advanced machine learning algorithms to figure out what's most significant from all of these tags and user behavior data. 
+* _**The Netflix recommendation engine**_, provides members with personalized suggestions to reduce the amount of time and frustration to find something great content to watch.
 
 
  ### **How Reactive Machines Work**
@@ -21,6 +21,8 @@ Reactive AI is the most basic sort of artificial intelligence. Reactive machines
 * Deep Blue, the chess-playing computer operates by recognizing the pieces on a chess board and understanding how they move according to the rules of chess, acknowledging each piece's current position, and selecting the best logical play at the time. The machine does not look for future potential plays, but rather focuses on current scenarios and reacts on it as per possible best action. Every turn was viewed as its own reality, separate from any other movement that was made beforehand.
 
 * AlphaGo, which has beaten top human Go specialists, is unable to predict all possible future moves as well. It uses a neural network to analyze game advances, which is more advanced than Deep Blue's. 
+
+* _**The Netflix recommendation engine**_, They employ advanced machine learning algorithms to figure out what's most significant from all of these tags and user behavior data. 
 
 
 #### Images of the Reactive Machines
