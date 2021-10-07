@@ -33,6 +33,10 @@ Reactive AI is the most basic sort of artificial intelligence. Reactive machines
 
 <img src="https://miro.medium.com/max/2000/1*5kAwzW1H15Hy6uGh7HYC1Q.jpeg" width="450" height="250">                                                           
 
+First Header | Second Header
+------------ | -------------
+Content from cell 1 | Content from cell 2
+Content in the first column | Content in the second column
 
 
 
