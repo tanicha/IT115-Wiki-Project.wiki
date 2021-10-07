@@ -18,5 +18,6 @@ Deep Blue, the chess-playing computer operates by recognizing the pieces on a ch
 
 AlphaGo, which has beaten top human Go specialists, is unable to predict all possible future moves as well. It uses a neural network to analyze game advances, which is more advanced than Deep Blue's. 
 
+Reactive AI is the most basic sort of artificial intelligence, and it is built to provide predictable results based on the input it gets.
 
 _Written by Tani Cha_
