@@ -1,6 +1,6 @@
 # What is AI self Awareness?
 
-AI self awareness has been a controversial topic amounts the computer community, the idea of a computer or robot being aware of its physical state is troubling to some, but fascinating to others. To really understand What AI is we would have to look at the coding and the creation of the computer
+AI self awareness has been a controversial topic among the computer community, the idea of a computer or robot being aware of its physical state is troubling to some, but fascinating to others. To really understand What AI is we would have to look at the coding and the creation of the computer
 
  Theory of mind is the state of ones psych, to become aware that you are alive, have thoughts and feelings towards others or of ones self. The theory of mind in computers is not yet a world wide phenomenon, however there are a couple AI's that have become self aware and created its own there thoughts unique to them 
 
