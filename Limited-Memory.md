@@ -1,1 +1,4 @@
 Limited memory consists of machine learning models that take knowledge from previously learned information, facts, stored data, and events. Limited memory can analyze past action or data to improve its functions. Limited memory consists of technologies such as voice assistants, chatbots, self-driving cars, and many more. AI is continuously growing and developing in order to improve our lives and make it easier…
+
+# Evolution of Self Driving Vehicles
+Self-Driving vehicles, also known as autonomous vehicles, use limited memory technology. Its software analyzes its environment detecting patterns and adapts quickly. It examines its surroundings such as traffic, pedestrians, and other vehicles to determine the appropriate speed or direction to go. According to the site, Sintelly, "In the past, autonomous vehicles without limited memory AI needed up to 100 seconds to react and make decisions based on external factors." 
