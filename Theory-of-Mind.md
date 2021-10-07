@@ -4,6 +4,7 @@ Understanding, "Theory of Mind", is first knowing that everything is theoretical
 <img src="https://d1jnx9ba8s6j9r.cloudfront.net/blog/wp-content/uploads/2019/06/Theory-of-Mind-AI-Types-Of-Artificial-Intelligence-Edureka.jpg"  width="450" height="250">
 
 # Possibilities: Theory of Mind
+Given the idea that AI are able
 
 
 
