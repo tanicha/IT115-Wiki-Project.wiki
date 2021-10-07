@@ -5,16 +5,12 @@ Reactive AI is the most basic sort of artificial intelligence. Reactive machines
 
 * _**Deep Blue**_, IBM‘s chess-playing supercomputer. 
 
-<img src="https://pbs.twimg.com/media/DeXC3zVU0AAfee4.jpg" width="450" height="230">
-
 
 * _**AlphaGo**_, Google DeepMind's computer program that plays the board game Go. 
 
-<img src="https://edgy.app/wp-content/uploads/2020/10/Showdown-between-Google-DeepMind39s-AlphaGo-AI.webp" width="450" height="250">
 
 * _**The Netflix recommendation engine**_, They employ advanced machine learning algorithms to figure out what's most significant from all of these tags and user behavior data. 
 
-<img src="https://miro.medium.com/max/2000/1*5kAwzW1H15Hy6uGh7HYC1Q.jpeg" width="450" height="250">
 
 ### **How Reactive Machines Work**
 
