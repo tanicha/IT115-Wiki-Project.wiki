@@ -2,7 +2,7 @@
 
 [Reactive Machines](https://github.com/tanicha/IT115-Wiki-Project/wiki/Reactive-Machines)
 
-3. Limited Memory
+[Limited Memory](https://github.com/tanicha/IT115-Wiki-Project/wiki/Limited-Memory)
 
 4. Theory of Mind
 
