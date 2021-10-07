@@ -22,7 +22,7 @@ Reactive AI is the most basic sort of artificial intelligence. Reactive machines
 
 * AlphaGo, which has beaten top human Go specialists, is unable to predict all possible future moves as well. It uses a neural network to analyze game advances, which is more advanced than Deep Blue's. 
 
-* _**The Netflix recommendation engine**_, They employ advanced machine learning algorithms to figure out what's most significant from all of these tags and user behavior data. 
+*The Netflix recommendation engine**_, They employ advanced machine learning algorithms to figure out what's most significant from all of these tags and user behavior data. 
 
 
 #### Images of the Reactive Machines
