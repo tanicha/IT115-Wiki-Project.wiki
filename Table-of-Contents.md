@@ -10,4 +10,4 @@
 
 [Resources](https://github.com/tanicha/IT115-Wiki-Project/wiki/Resources)
 
-Contact Us Page
+[Contact Us](https://github.com/tanicha/IT115-Wiki-Project/wiki/Contact-Us)
