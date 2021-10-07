@@ -1,5 +1,5 @@
 # What are Reactive Machines? 
-Reactive machines are simple in that they don't store "memories" or use previous actions to predict future ones. They simply observe and react to the environment around them. These are the earliest AI systems, and their capabilities are extremely limited. They simulate the ability of the human mind to respond to various stimuli.
+Reactive AI is the most basic sort of artificial intelligence. Reactive machines are simple in that they don't store "memories" or use previous actions to predict future ones. They simply observe and react to the environment around them. These are the earliest AI systems, and their capabilities are extremely limited. They simulate the ability of the human mind to respond to various stimuli.
 
 ### **Examples of Reactive Machines**
 
@@ -22,6 +22,6 @@ Deep Blue, the chess-playing computer operates by recognizing the pieces on a ch
 
 AlphaGo, which has beaten top human Go specialists, is unable to predict all possible future moves as well. It uses a neural network to analyze game advances, which is more advanced than Deep Blue's. 
 
-Reactive AI is the most basic sort of artificial intelligence, and it is built to provide predictable results based on the input it gets.
+Although reactive AI was a significant step forward in artificial intelligence development, these AIs are limited to the tasks for which they were created. As a result, they're naturally constrained and open for development. From this type, scientists created the next level of AI.
 
 _Written by Tani Cha_
