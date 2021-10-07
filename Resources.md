@@ -17,3 +17,9 @@
 9. https://www.mygreatlearning.com/blog/what-is-artificial-intelligence/
 
 10. https://sintelly.com/articles/what-is-limited-memory-ai
+
+11. https://searchenterpriseai.techtarget.com/definition/Turing-test
+
+12. https://www.thefuturescentre.org/signal/googles-ai-creates-its-own-universal-language/
+
+13. https://meaxr.medium.com/self-awareness-in-ai-97a6a31c9a9e
