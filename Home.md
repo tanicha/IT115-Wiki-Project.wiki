@@ -19,4 +19,4 @@ There are four types of Artificial Intelligence:
 
 [Table of Contents](https://github.com/tanicha/IT115-Wiki-Project/wiki/Table-of-Contents)
 
-[Resource Page](https://github.com/tanicha/IT115-Wiki-Project/wiki/6)
+[Resources Page](https://github.com/tanicha/IT115-Wiki-Project/wiki/Resources)
