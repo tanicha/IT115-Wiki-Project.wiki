@@ -5,7 +5,7 @@
 ***
 Reactive AI is the most basic sort of artificial intelligence. Reactive machines are simple in that they don't store "memories" or use previous actions to predict future ones. They simply observe and react to the environment around them. These are the earliest AI systems, and their capabilities are extremely limited. They simulate the ability of the human mind to respond to various stimuli.
 
-## **Examples of Reactive Machines**
+### **Examples of Reactive Machines**
 
 * _**Deep Blue**_, IBM‘s chess-playing supercomputer. 
 
