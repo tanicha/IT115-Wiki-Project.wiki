@@ -25,3 +25,10 @@ Reactive AI is the most basic sort of artificial intelligence. Reactive machines
 Although reactive AI was a significant step forward in artificial intelligence development, these AIs are limited to the tasks for which they were created. As a result, they're naturally constrained and open for development. From this type, scientists created the next level of AI.
 
 _Written by Tani Cha_
+
+
+
+
+* _**Deep Blue**_, IBM‘s chess-playing supercomputer.                            <img src="https://pbs.twimg.com/media/DeXC3zVU0AAfee4.jpg" width="450" height="230">
+
+
