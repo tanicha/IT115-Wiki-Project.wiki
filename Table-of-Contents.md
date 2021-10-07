@@ -8,6 +8,6 @@
 
 5. Self Awareness
 
-[Resource Page](https://github.com/tanicha/IT115-Wiki-Project/wiki/Resources)
+[Resources](https://github.com/tanicha/IT115-Wiki-Project/wiki/Resources)
 
 Contact Us Page
