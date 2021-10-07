@@ -14,6 +14,8 @@ Reactive machines are simple in that they don't store "memories" or use previous
 
 * _**The Netflix recommendation engine**_, They employ advanced machine learning algorithms to figure out what's most significant from all of these tags and user behavior data. 
 
+<img src="https://miro.medium.com/max/2000/1*5kAwzW1H15Hy6uGh7HYC1Q.jpeg"width="350" height="250">
+
 ### **How Reactive Machines Work**
 
 Deep Blue, the chess-playing computer operates by recognizing the pieces on a chess board and understanding how they move according to the rules of chess, acknowledging each piece's current position, and selecting the best logical play at the time. The machine does not look for future potential plays, but rather focuses on current scenarios and reacts on it as per possible best action. Every turn was viewed as its own reality, separate from any other movement that was made beforehand.
