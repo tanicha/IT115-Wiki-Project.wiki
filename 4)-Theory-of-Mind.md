@@ -1,2 +1,2 @@
-# Understanding Theory of Mind
+# Concept: Theory of Mind
 Understanding, "Theory of Mind", is first knowing that everything is theoretical. We have not reached that level of technology and scientific capabilities to create this kind of Artificial Intelligence (AI). To reach this level of AI, such machines would need to understand the concept and process of the human mind, connecting thoughts and emotions of living things and how that affects behavior of living things. To achieve this, personally I believe
