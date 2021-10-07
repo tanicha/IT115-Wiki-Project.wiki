@@ -1,4 +1,4 @@
-Home Page
+[Home Page](https://github.com/tanicha/IT115-Wiki-Project/wiki)
 
 2. Reactive Machines
 
