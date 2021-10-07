@@ -29,7 +29,8 @@ _Written by Tani Cha_
 
 
 
-* _**Deep Blue**_: <img src="https://pbs.twimg.com/media/DeXC3zVU0AAfee4.jpg" width="450" height="230">      
+* _**Deep Blue**_: 
+<img src="https://pbs.twimg.com/media/DeXC3zVU0AAfee4.jpg" width="450" height="230">      
                                                            
 
 
