@@ -21,7 +21,7 @@ Reactive AI is the most basic sort of artificial intelligence. Reactive machines
 * AlphaGo, which has beaten top human Go specialists, is unable to predict all possible future moves as well. It uses a neural network to analyze game advances, which is more advanced than Deep Blue's. 
 
 
-### Images of the Reactive Machines
+#### Images of the Reactive Machines
 
 * _**Deep Blue**_: 
 <img src="https://pbs.twimg.com/media/DeXC3zVU0AAfee4.jpg" width="450" height="230">    
