@@ -15,3 +15,5 @@
 8. https://sitn.hms.harvard.edu/flash/2017/history-artificial-intelligence/
 
 9. https://www.mygreatlearning.com/blog/what-is-artificial-intelligence/
+
+10. https://sintelly.com/articles/what-is-limited-memory-ai
