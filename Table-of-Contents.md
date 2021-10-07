@@ -6,7 +6,7 @@
 
 [Theory of Mind](https://github.com/tanicha/IT115-Wiki-Project/wiki/Theory-of-Mind)
 
-5. Self Awareness
+[Self Awareness](https://github.com/tanicha/IT115-Wiki-Project/wiki/Self-Awareness)
 
 [Resources](https://github.com/tanicha/IT115-Wiki-Project/wiki/Resources)
 
