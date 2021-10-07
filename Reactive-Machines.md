@@ -30,6 +30,6 @@ _Written by Tani Cha_
 
 
 * _**Deep Blue**_, IBM‘s chess-playing supercomputer.                   
-                                                                  <img src="https://pbs.twimg.com/media/DeXC3zVU0AAfee4.jpg" width="450" height="230">
+                                                            <img src="https://pbs.twimg.com/media/DeXC3zVU0AAfee4.jpg" width="450" height="230">
 
 
