@@ -20,7 +20,6 @@ Reactive AI is the most basic sort of artificial intelligence. Reactive machines
 
 Although reactive AI was a significant step forward in artificial intelligence development, these AIs are limited to the tasks for which they were created. As a result, they're naturally constrained and open for development. From this type, scientists created the next level of AI.
 
-_Written by Tani Cha_
 
 ### Images of the Reactive Machines
 
@@ -35,3 +34,4 @@ _Written by Tani Cha_
 <img src="https://miro.medium.com/max/2000/1*5kAwzW1H15Hy6uGh7HYC1Q.jpeg" width="450" height="250">                                                           
 
 
+_Written by Tani Cha_
