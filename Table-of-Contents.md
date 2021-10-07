@@ -4,7 +4,7 @@
 
 [Limited Memory](https://github.com/tanicha/IT115-Wiki-Project/wiki/Limited-Memory)
 
-4. Theory of Mind
+[Theory of Mind](https://github.com/tanicha/IT115-Wiki-Project/wiki/Theory-of-Mind)
 
 5. Self Awareness
 
