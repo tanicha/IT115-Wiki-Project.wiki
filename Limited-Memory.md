@@ -1,3 +1,5 @@
+_written by Kimberly Le_
+
 # **What is Limited Memory?**
 
 <img src="https://www.amritsardigitalacademy.in/blog/wp-content/uploads/2020/03/limited-memory.jpg" align="right" width=450>   
