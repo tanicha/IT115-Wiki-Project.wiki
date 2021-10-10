@@ -1,4 +1,5 @@
 # What is Limited Memory?
+![](https://www.amritsardigitalacademy.in/blog/wp-content/uploads/2020/03/limited-memory.jpg)
 Limited memory consists of machine learning models that take knowledge from previously learned information, facts, stored data, and events. Limited memory can analyze past action or data to improve its functions. Limited memory consists of technologies such as voice assistants, chatbots, self-driving cars, and many more. AI is continuously growing and developing in order to improve our lives and make it easier. Limited memory is required to create every machine learning models.
 
 ### Types of Limited Memory
