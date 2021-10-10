@@ -1,5 +1,6 @@
 # What is Limited Memory?
-![](https://www.amritsardigitalacademy.in/blog/wp-content/uploads/2020/03/limited-memory.jpg)
+
+<img src="https://www.amritsardigitalacademy.in/blog/wp-content/uploads/2020/03/limited-memory.jpg" align="right" width=450>   
 Limited memory consists of machine learning models that take knowledge from previously learned information, facts, stored data, and events. Limited memory can analyze past action or data to improve its functions. Limited memory consists of technologies such as voice assistants, chatbots, self-driving cars, and many more. AI is continuously growing and developing in order to improve our lives and make it easier. Limited memory is required to create every machine learning models.
 
 ### Types of Limited Memory
@@ -19,5 +20,11 @@ Limited memory consists of machine learning models that take knowledge from prev
 5. Feedback becomes data
 6. Repeat Step 1. Continue to iterate on this cycle.
 
-### Evolution of Self Driving Vehicles
+# Evolution of Self Driving Vehicles
+
+<img src="https://mhdtv.in/wp-content/uploads/2021/02/selfdriving-800x445.png" alt="alt text" align="left" width=450>
+
 Self-Driving vehicles, also known as autonomous vehicles, use limited memory technology. Its software analyzes its environment detecting patterns and adapts quickly. It examines its surroundings such as traffic, pedestrians, and other vehicles to determine the appropriate speed or direction to go. According to the site, _Sintelly_, "In the past, autonomous vehicles without limited memory AI needed up to 100 seconds to react and make decisions based on external factors." 
+
+
+
