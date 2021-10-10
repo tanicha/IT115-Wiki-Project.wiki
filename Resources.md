@@ -23,3 +23,7 @@
 12. https://www.thefuturescentre.org/signal/googles-ai-creates-its-own-universal-language/
 
 13. https://meaxr.medium.com/self-awareness-in-ai-97a6a31c9a9e
+
+14. https://edgy.app/examples-of-artificial-intelligence#:~:text=What%20are%20the%20Four%20Types%20of%20AI%3F%201,3%20Theory%20of%20Mind.%20...%204%20Self-Awareness.%20
+
+15. https://www.govtech.com/computing/understanding-the-four-types-of-artificial-intelligence.html
