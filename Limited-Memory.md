@@ -18,7 +18,7 @@ Limited memory consists of machine learning models that take knowledge from prev
 3. Model Predictions
 4. Feedback
 5. Feedback becomes data
-6. Repeat Step 1. 
+6. Repeat Step 1
 
 # Evolution of Self Driving Vehicles
 
