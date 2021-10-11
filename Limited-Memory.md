@@ -28,5 +28,8 @@ Limited memory consists of machine learning models that take knowledge from prev
 
 Self-Driving vehicles, also known as autonomous vehicles, use limited memory technology. Its software analyzes its environment detecting patterns and adapts quickly. It examines its surroundings such as traffic, pedestrians, and other vehicles to determine the appropriate speed or direction to go. According to the site, _Sintelly_, "In the past, autonomous vehicles without limited memory AI needed up to 100 seconds to react and make decisions based on external factors." 
 
+[Table of Contents](https://github.com/tanicha/IT115-Wiki-Project/wiki/Table-of-Contents)
 
+[Resources Page](https://github.com/tanicha/IT115-Wiki-Project/wiki/Resources)
 
+[Contact Us](https://github.com/tanicha/IT115-Wiki-Project/wiki/Contact-Us)
