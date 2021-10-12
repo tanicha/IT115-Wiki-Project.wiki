@@ -3,3 +3,6 @@
 
 ### Tani Cha
 Email: TCha000@sea.yearup.org
+
+### Alan Nguyen
+Email: anguyen000@sea.yearup.org
