@@ -21,9 +21,9 @@ Email: TCha000@sea.yearup.org
 ### Alan Nguyen
 Email: anguyen000@sea.yearup.org
 
-<pre></pre>
-
 [GitHub](https://github.com/alann26)
+
+<pre></pre>
 
 ***
 
