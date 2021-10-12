@@ -14,15 +14,15 @@ Limited memory consists of machine learning models that take knowledge from prev
 
 ## How does Limited Memory Work?
 1. There's a team who continuously trains a model on new data
-2. AI environment is built in order for models to automatically train and renew
+1. AI environment is built in order for models to automatically train and renew
 
 **Learning Cycle**
 1. Training Data
-2. Build
-3. Model Predictions
-4. Feedback
-5. Feedback becomes data
-6. Repeat Step 1
+1. Build
+1. Model Predictions
+1. Feedback
+1. Feedback becomes data
+1. Repeat Step 1
 
 # Evolution of Self Driving Vehicles
 
