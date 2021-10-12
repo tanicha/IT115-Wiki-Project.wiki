@@ -1,5 +1,6 @@
 
-_Written by Tani Cha_
+_written by Tani Cha_
+
 
 ***
 # What are Reactive Machines? 
