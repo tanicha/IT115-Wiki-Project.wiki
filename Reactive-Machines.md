@@ -16,8 +16,6 @@ Reactive AI is the most basic sort of artificial intelligence. Reactive machines
 * _**The Netflix recommendation engine**_, provides members with personalized suggestions to reduce the amount of time and frustration to find something great content to watch.
 
 
-* _**Deep Blue**_ <img src="https://pbs.twimg.com/media/DeXC3zVU0AAfee4.jpg" alt="alt text" align="right" width=450>
-
  ### **How Reactive Machines Work**
 
 * Deep Blue, the chess-playing computer operates by recognizing the pieces on a chess board and understanding how they move according to the rules of chess, acknowledging each piece's current position, and selecting the best logical play at the time. The machine does not look for future potential plays, but rather focuses on current scenarios and reacts on it as per possible best action. Every turn was viewed as its own reality, separate from any other movement that was made beforehand.
@@ -28,6 +26,9 @@ Reactive AI is the most basic sort of artificial intelligence. Reactive machines
 
 
  ### Images of the Reactive Machines
+
+
+* _**Deep Blue**_ <img src="https://pbs.twimg.com/media/DeXC3zVU0AAfee4.jpg" alt="alt text" align="right" width=450>
 
 ### * _**Deep Blue**_: 
 <img src="https://pbs.twimg.com/media/DeXC3zVU0AAfee4.jpg" width="450" height="230">    
