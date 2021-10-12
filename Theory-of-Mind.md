@@ -1,4 +1,4 @@
-_written by: Alan Nguyen_
+_written by Alan Nguyen_
 
 ***
 
