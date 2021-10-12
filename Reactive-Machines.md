@@ -28,7 +28,7 @@ Reactive AI is the most basic sort of artificial intelligence. Reactive machines
  ### Images of the Reactive Machines
 
 
-* _**Deep Blue**_ <img src="https://pbs.twimg.com/media/DeXC3zVU0AAfee4.jpg" alt="alt text" align="right" width=450>
+* _**Deep Blue**_ <img src="https://pbs.twimg.com/media/DeXC3zVU0AAfee4.jpg" alt="alt text" align="right" width=300>
 
 ### * _**Deep Blue**_: 
 <img src="https://pbs.twimg.com/media/DeXC3zVU0AAfee4.jpg" width="450" height="230">    
