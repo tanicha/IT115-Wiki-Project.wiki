@@ -28,16 +28,13 @@ Reactive AI is the most basic sort of artificial intelligence. Reactive machines
  ### Images of the Reactive Machines
 
 
-* _**Deep Blue**_
-<img src="https://pbs.twimg.com/media/DeXC3zVU0AAfee4.jpg" alt="alt text" align="right" width=300>
+* _**Deep Blue**_<img src="https://pbs.twimg.com/media/DeXC3zVU0AAfee4.jpg" alt="alt text" align="right" width=300>
 
 
- * _**AlphaGo**_
- <img src="https://edgy.app/wp-content/uploads/2020/10/Showdown-between-Google-DeepMind39s-AlphaGo-AI.webp" alt="alt text" align="right" width=300>
+ * _**AlphaGo**_ <img src="https://edgy.app/wp-content/uploads/2020/10/Showdown-between-Google-DeepMind39s-AlphaGo-AI.webp" alt="alt text" align="right" width=300>
 
 
- * _**The Netflix recommendation engine**_
-<img src="https://miro.medium.com/max/2000/1*5kAwzW1H15Hy6uGh7HYC1Q.jpeg" alt="alt text" align="right" width=300>
+ * _**The Netflix recommendation engine**_<img src="https://miro.medium.com/max/2000/1*5kAwzW1H15Hy6uGh7HYC1Q.jpeg" alt="alt text" align="right" width=300>
                                                       
 
 
