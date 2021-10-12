@@ -8,3 +8,13 @@ Given the idea that AI are able
 
 
 
+
+***
+
+[Table of Contents](https://github.com/tanicha/IT115-Wiki-Project/wiki/Table-of-Contents)
+
+[Resources Page](https://github.com/tanicha/IT115-Wiki-Project/wiki/Resources)
+
+[Contact Us](https://github.com/tanicha/IT115-Wiki-Project/wiki/Contact-Us)
+
+
