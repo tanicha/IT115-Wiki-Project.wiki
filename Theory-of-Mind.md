@@ -9,6 +9,7 @@ Given the idea that AI are able to process the human mind would be change the wo
 
 # What Could Be: Theory of Mind
 
+<img src="https://m.media-amazon.com/images/I/51F0Aup-8kL._AC_SY580_.jpg"  width="175" height="175">  <img src="https://www.manufacturingtomorrow.com/images/upload/images/image03(1).jpg"  width="175" height="175">
 
 
 
