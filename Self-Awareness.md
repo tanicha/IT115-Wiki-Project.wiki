@@ -1,3 +1,7 @@
+written by Kamal
+
+***
+
 # What is AI self Awareness?
 
 AI self awareness has been a controversial topic among the programming community, the idea of a computer or robot being aware of its physical state is troubling to some, but fascinating to others. To really understand What AI is we would have to look at the coding and the creation of the computer
