@@ -1,4 +1,4 @@
-[Home Page](https://github.com/tanicha/IT115-Wiki-Project/wiki)
+[Home Page](https://github.com/tanicha/IT115-Wiki-Project/wiki/Home-:-Artificial-Intelligence)
 
 [Reactive Machines](https://github.com/tanicha/IT115-Wiki-Project/wiki/Reactive-Machines)
 
