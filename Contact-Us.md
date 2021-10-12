@@ -5,12 +5,20 @@ Email: kle@sea.yearup.org
 
 <pre></pre>
 
+***
+
+
 ### Tani Cha
 Email: TCha000@sea.yearup.org
 
 <pre></pre>
 
+***
+
+
 ### Alan Nguyen
 Email: anguyen000@sea.yearup.org
 
 <pre></pre>
+
+***
