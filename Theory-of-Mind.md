@@ -4,6 +4,8 @@ Understanding, "Theory of Mind", is first knowing that everything is theoretical
 
 <img src="https://d1jnx9ba8s6j9r.cloudfront.net/blog/wp-content/uploads/2019/06/Theory-of-Mind-AI-Types-Of-Artificial-Intelligence-Edureka.jpg"  width="450" height="250">
 
+***
+
 ## Continued Thoughts: Theory of Mind
 Given the idea that AI are able to process the human mind would be change the world completely. To think that we could create something from nothing and "it" becoming an actual "thing", which to our understanding be called, a "robot". A robot would essentially be able to comprehend human thoughts, emotions, and ability to do what, we "humans" can do which is a crazy thought in itself given the fact that people have a hard time understanding each other as is. This leads me to wonder, what exactly is "their" understanding of the human mind and how do "they" know that, that is the correct form of thinking and understanding? There is so much thought that can go into that question and would eventually lead to political views and so much more that the conversation would be endless, therefore we can leave our thoughts there and wonder the possibilities.
 
