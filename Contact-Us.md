@@ -3,6 +3,8 @@ Email: kle@sea.yearup.org
 
 [Linkedin](https://www.linkedin.com/in/kimberly-le-3aa09b197/)
 
+[GitHub](https://github.com/lekimberly17)
+
 <pre></pre>
 
 ***
