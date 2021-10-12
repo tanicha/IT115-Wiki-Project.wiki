@@ -28,7 +28,7 @@ Reactive AI is the most basic sort of artificial intelligence. Reactive machines
 * The Netflix recommendation engine, employs an advanced machine learning algorithm to figure out what's most significant from all of these tags and user behavior data. 
 
 
- ### Images of the Reactive Machines
+ ### Images of Reactive Machines
 
 
 
