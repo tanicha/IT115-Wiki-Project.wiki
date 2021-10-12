@@ -1,4 +1,4 @@
-written by Kamal
+_written by Kamal Nur_
 
 ***
 
