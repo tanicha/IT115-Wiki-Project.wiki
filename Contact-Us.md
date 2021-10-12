@@ -25,4 +25,4 @@ Email: anguyen000@sea.yearup.org
 
 
 ###  Kamal Nur
-Email: Knursea.yearup.org
+Email: Knur.sea@yearup.org
