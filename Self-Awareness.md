@@ -17,3 +17,12 @@ In conclusion AI self Awareness is still a work in progress. It has its positive
 
 
 ![](https://images.pexels.com/photos/2599244/pexels-photo-2599244.jpeg?auto=compress&cs=tinysrgb&dpr=2&w=500)
+
+
+***
+
+[Table of Contents](https://github.com/tanicha/IT115-Wiki-Project/wiki/Table-of-Contents)
+
+[Resources Page](https://github.com/tanicha/IT115-Wiki-Project/wiki/Resources)
+
+[Contact Us](https://github.com/tanicha/IT115-Wiki-Project/wiki/Contact-Us)
