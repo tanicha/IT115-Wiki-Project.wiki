@@ -13,7 +13,7 @@ AI self awareness has been a controversial topic among the programming community
 
 Another method of identifying if an AI is self aware is the Turing Test. In 1950 a man named Alan Turing invented a test that can accurately determine if the AI or computer was just as or more intelligent than a human being. He created a scenario which has two humans and one computer each in their own space and in these spaces one of the humans asks specific questions to both the other person and computer about a specific topic and once both subjects came up with and answer. The questionnaire is then liable to decide which answer came from the computer or the human.
 
-In conclusion AI self Awareness is still a work in progress. It has its positives and it has its negatives, but it is a goal for the computer coding and programming community. AI self awareness is an event in the near future. There are multiple methods to test and weigh the level of intelligence an AI has to evaluate if the AI is self aware, however creating a consciousness for a robot or computer is still in development. 
+In conclusion, AI self Awareness is still a work in progress. It has its positives and it has its negatives, but it is a goal for the computer coding and programming community. AI self awareness is an event in the near future. There are multiple methods to test and weigh the level of intelligence an AI has to evaluate if the AI is self aware, however creating a consciousness for a robot or computer is still in development. 
 
 
 ![](https://images.pexels.com/photos/2599244/pexels-photo-2599244.jpeg?auto=compress&cs=tinysrgb&dpr=2&w=500)
